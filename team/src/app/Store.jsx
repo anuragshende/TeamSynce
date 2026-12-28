@@ -3,6 +3,6 @@ import authReducer from "../feacture/Auth/State/auth/authSlice.jsx"
 
 export const store = configureStore({
     reducer:{
-       autH: authReducer,
+       auth: authReducer,
     }
 });
